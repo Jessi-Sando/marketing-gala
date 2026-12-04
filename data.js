@@ -209,7 +209,8 @@ const UNITS = [
         { date: "2026-11-28", views: 2257, likes: 16, comments: 0, shares: 0, saves: 0, interactions: 17, reach: 791, profileViews: 30, followers: 4566, followersDelta: -3, fbFollowers: 3930, fbInteractions: 6 },
         { date: "2026-11-29", views: 695, likes: 2, comments: 0, shares: 0, saves: 1, interactions: 3, reach: 288, profileViews: 7, followers: 4567, followersDelta: 1, fbFollowers: 3934, fbInteractions: 0 },
         { date: "2026-12-01", views: 2588, likes: 45, comments: 2, shares: 4, saves: 1, interactions: 60, reach: 854, profileViews: 29, followers: 4570, followersDelta: 3, fbFollowers: 3954, fbInteractions: 8 },
-        { date: "2026-12-02", views: 1311, likes: 14, comments: 0, shares: 3, saves: 0, interactions: 20, reach: 531, profileViews: 22, followers: 4572, followersDelta: 2, fbFollowers: 3980, fbInteractions: 2 }
+        { date: "2026-12-02", views: 1311, likes: 14, comments: 0, shares: 3, saves: 0, interactions: 20, reach: 531, profileViews: 22, followers: 4572, followersDelta: 2, fbFollowers: 3980, fbInteractions: 2 },
+        { date: "2026-12-03", views: 878, likes: 12, comments: 0, shares: 4, saves: 0, interactions: 20, reach: 323, profileViews: 23, followers: 4571, followersDelta: -1, fbFollowers: 4014, fbInteractions: 35 }
       ] }
   },
   {
@@ -395,7 +396,8 @@ const UNITS = [
         { date: "2026-11-28", views: 97, likes: 0, comments: 0, shares: 0, saves: 1, interactions: 2, reach: 23, profileViews: 7, followers: 6529, followersDelta: -2, fbFollowers: 7205, fbInteractions: 0 },
         { date: "2026-11-29", views: 801, likes: 8, comments: 0, shares: 0, saves: 1, interactions: 10, reach: 255, profileViews: 21, followers: 6528, followersDelta: -1, fbFollowers: 7205, fbInteractions: 2 },
         { date: "2026-12-01", views: 3477, likes: 18, comments: 0, shares: 10, saves: 1, interactions: 41, reach: 1462, profileViews: 101, followers: 6531, followersDelta: 3, fbFollowers: 7206, fbInteractions: 3 },
-        { date: "2026-12-02", views: 1606, likes: 6, comments: 1, shares: 2, saves: 1, interactions: 12, reach: 788, profileViews: 74, followers: 6539, followersDelta: 8, fbFollowers: 7206, fbInteractions: 0 }
+        { date: "2026-12-02", views: 1606, likes: 6, comments: 1, shares: 2, saves: 1, interactions: 12, reach: 788, profileViews: 74, followers: 6539, followersDelta: 8, fbFollowers: 7206, fbInteractions: 0 },
+        { date: "2026-12-03", views: 799, likes: 0, comments: 0, shares: 1, saves: 0, interactions: 2, reach: 499, profileViews: 64, followers: 6538, followersDelta: -1, fbFollowers: 7208, fbInteractions: 0 }
       ] }
   },
   {
@@ -576,7 +578,8 @@ const UNITS = [
         { date: "2026-11-28", views: 220, likes: 0, comments: 0, shares: 0, saves: 0, interactions: 0, reach: 25, profileViews: 3, followers: 1297, followersDelta: 0, fbFollowers: 178, fbInteractions: 0 },
         { date: "2026-11-29", views: 32, likes: 0, comments: 0, shares: 0, saves: 0, interactions: 0, reach: 19, profileViews: 1, followers: 1297, followersDelta: 0, fbFollowers: 178, fbInteractions: 0 },
         { date: "2026-12-01", views: 34, likes: 0, comments: 0, shares: 0, saves: 0, interactions: 0, reach: 12, profileViews: 2, followers: 1297, followersDelta: 0, fbFollowers: 178, fbInteractions: 0 },
-        { date: "2026-12-02", views: 22, likes: 0, comments: 0, shares: 0, saves: 0, interactions: 0, reach: 10, profileViews: 0, followers: 1296, followersDelta: -1, fbFollowers: 178, fbInteractions: 0 }
+        { date: "2026-12-02", views: 22, likes: 0, comments: 0, shares: 0, saves: 0, interactions: 0, reach: 10, profileViews: 0, followers: 1296, followersDelta: -1, fbFollowers: 178, fbInteractions: 0 },
+        { date: "2026-12-03", views: 318, likes: 12, comments: 0, shares: 0, saves: 0, interactions: 13, reach: 136, profileViews: 11, followers: 1296, followersDelta: 0, fbFollowers: 178, fbInteractions: 0 }
       ] }
   },
   {
@@ -747,7 +750,8 @@ const UNITS = [
         { date: "2026-11-28", views: 348, likes: 2, comments: 0, shares: 0, saves: 0, interactions: 2, reach: 150, profileViews: 53, followers: 8989, followersDelta: 1, fbFollowers: 15623, fbInteractions: 0 },
         { date: "2026-11-29", views: 11480, likes: 273, comments: 3, shares: 22, saves: 7, interactions: 327, reach: 1264, profileViews: 79, followers: 8993, followersDelta: 4, fbFollowers: 15624, fbInteractions: 0 },
         { date: "2026-12-01", views: 967, likes: 17, comments: 0, shares: 3, saves: 2, interactions: 25, reach: 103, profileViews: 29, followers: 8997, followersDelta: 4, fbFollowers: 15623, fbInteractions: 0 },
-        { date: "2026-12-02", views: 713, likes: 9, comments: 0, shares: 3, saves: 1, interactions: 16, reach: 145, profileViews: 34, followers: 8998, followersDelta: 1, fbFollowers: 15623, fbInteractions: 0 }
+        { date: "2026-12-02", views: 713, likes: 9, comments: 0, shares: 3, saves: 1, interactions: 16, reach: 145, profileViews: 34, followers: 8998, followersDelta: 1, fbFollowers: 15623, fbInteractions: 0 },
+        { date: "2026-12-03", views: 325, likes: 6, comments: 0, shares: 0, saves: 0, interactions: 6, reach: 14, profileViews: 28, followers: 9008, followersDelta: 10, fbFollowers: 15623, fbInteractions: 0 }
       ] }
   },
   {
@@ -917,7 +921,8 @@ const UNITS = [
         { date: "2026-11-28", views: 6966, likes: 32, comments: 0, shares: 9, saves: 1, interactions: 52, reach: 3150, profileViews: 366, followers: 20115, followersDelta: 41, fbFollowers: 17810, fbInteractions: 0 },
         { date: "2026-11-29", views: 28170, likes: 571, comments: 6, shares: 130, saves: 30, interactions: 869, reach: 2815, profileViews: 395, followers: 20153, followersDelta: 38, fbFollowers: 17815, fbInteractions: 0 },
         { date: "2026-12-01", views: 3983, likes: 69, comments: 1, shares: 9, saves: 6, interactions: 94, reach: 122, profileViews: 163, followers: 20180, followersDelta: 27, fbFollowers: 17814, fbInteractions: 0 },
-        { date: "2026-12-02", views: 2416, likes: 33, comments: 1, shares: 5, saves: 5, interactions: 49, reach: 110, profileViews: 165, followers: 20197, followersDelta: 17, fbFollowers: 17817, fbInteractions: 0 }
+        { date: "2026-12-02", views: 2416, likes: 33, comments: 1, shares: 5, saves: 5, interactions: 49, reach: 110, profileViews: 165, followers: 20197, followersDelta: 17, fbFollowers: 17817, fbInteractions: 0 },
+        { date: "2026-12-03", views: 3502, likes: 62, comments: 0, shares: 5, saves: 2, interactions: 74, reach: 156, profileViews: 257, followers: 20229, followersDelta: 32, fbFollowers: 17822, fbInteractions: 0 }
       ] }
   },
   {
@@ -1080,7 +1085,8 @@ const UNITS = [
         { date: "2026-11-28", views: 11520, likes: 192, comments: 0, shares: 67, saves: 8, interactions: 335, reach: 762, profileViews: 327, followers: 706, followersDelta: 44, fbFollowers: 2, fbInteractions: 0 },
         { date: "2026-11-29", views: 14794, likes: 226, comments: 2, shares: 50, saves: 15, interactions: 344, reach: 609, profileViews: 300, followers: 763, followersDelta: 57, fbFollowers: 2, fbInteractions: 0 },
         { date: "2026-12-01", views: 5847, likes: 91, comments: 1, shares: 13, saves: 4, interactions: 122, reach: 778, profileViews: 172, followers: 794, followersDelta: 31, fbFollowers: 2, fbInteractions: 0 },
-        { date: "2026-12-02", views: 2198, likes: 31, comments: 1, shares: 5, saves: 3, interactions: 45, reach: 306, profileViews: 127, followers: 812, followersDelta: 18, fbFollowers: 2, fbInteractions: 0 }
+        { date: "2026-12-02", views: 2198, likes: 31, comments: 1, shares: 5, saves: 3, interactions: 45, reach: 306, profileViews: 127, followers: 812, followersDelta: 18, fbFollowers: 2, fbInteractions: 0 },
+        { date: "2026-12-03", views: 15057, likes: 362, comments: 8, shares: 91, saves: 27, interactions: 579, reach: 392, profileViews: 303, followers: 880, followersDelta: 68, fbFollowers: 2, fbInteractions: 0 }
       ] }
   }
 ];
